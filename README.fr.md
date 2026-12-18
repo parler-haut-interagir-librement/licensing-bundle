@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=20732eeca69f1d7451cdbbd78e89cd048fb7a8e7eecc32e00a750d0423edc8b7 -->
+<!-- phil-dev source-sha256=5bc67b2484adad7692f60b877e248c93e2645ad70e6091d54252673d0208be84 -->
 # phil/licensing-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/licensing-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/licensing-bundle)
 
 **La licence sous laquelle une œuvre est publiée, ce que cette licence demande et la page qui la présente : déclarée,
 vérifiée et affichée en HTML, en UJO (Universal JSON Output) ou en JSON-LD.**
@@ -92,7 +94,7 @@ $exportGuard->assertExportable(SubjectReference::of('book', $book->getId()));   
 
 ## Prérequis
 
-PHP 8.5 ou plus récent avec `ext-mbstring`, `phil/url`, Symfony 8.2 ou plus récent, Doctrine ORM 3.7 et Twig 3.21 ;
+PHP 8.5 ou plus récent avec `ext-mbstring`, `phil/url`, Symfony 8.2.2 ou plus récent, Doctrine ORM 3.7 et Twig 3.21 ;
 DoctrineBundle pour la table, TwigBundle pour la page, `symfony/translation` pour l'anglais et le français, `phil/ujo`
 pour le document UJO, `phil/structured-data` pour le JSON-LD, SecurityBundle pour le voter, `phil/paged-media-bundle`
 pour la garde des impressions, `symfony/form` et `symfony/validator` pour les formulaires.

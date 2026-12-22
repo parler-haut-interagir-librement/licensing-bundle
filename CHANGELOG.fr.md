@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=5f634bb4cb3ec44014605d1a5cbbd2d0a2f4366591599d8af8c9e97db72da812 -->
+<!-- phil-dev source-sha256=95e3ee791765f526d40fd9b03f7274abef66ce7c9562b5d1465b17aec5702539 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,19 @@
 Tous les changements notables de `phil/licensing-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.2-alpha - 2026-12-22
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/paged-media-bundle` 0.3, `phil/structured-data` 0.2 et `phil/ujo` 0.3,
+  les versions mineures publiées le 2026-12-18, et aucune plus ancienne.
+
+### Sécurité
+
+- Exige `twig/twig` 3.32.1 : la version de sécurité de Twig du 2026-12-21 corrige les avis sur les versions antérieures,
+  qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé), `CVE-2026-156288`, `CVE-2026-156285` et
+  `CVE-2026-156286`.
 
 ## 0.2.1-alpha - 2026-12-18
 

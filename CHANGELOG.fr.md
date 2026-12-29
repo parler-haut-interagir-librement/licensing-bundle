@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=95e3ee791765f526d40fd9b03f7274abef66ce7c9562b5d1465b17aec5702539 -->
+<!-- phil-dev source-sha256=c8d833299505daf4f2655cb01cbdccef05737deef15360ba99d5e8e01b75d391 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,27 @@
 Tous les changements notables de `phil/licensing-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.0-alpha - 2026-12-29
+
+**À la mise à niveau** : sur MySQL et MariaDB, exécutez la migration que le prochain `doctrine:migrations:diff` écrit,
+qui amène les clés à `utf8mb4_bin` et garde chaque ligne. Voir [Mise à niveau depuis
+0.2](doc/fr/installation.md#mise-à-niveau-depuis-02). Sur PostgreSQL, il n'y a rien à exécuter.
+
+### Modifié
+
+- `doctrine/dbal` passe des dépendances de développement aux dépendances : l'écouteur des clés lit ses plateformes.
+  L'ORM l'installe déjà.
+- Les dépendances de développement acceptent `phil/ujo` 0.4, la version mineure qu'ouvre sa branche principale, ainsi
+  que 0.3.
+- Les dépendances de développement prennent `phil/paged-media-bundle` 0.4, la version mineure publiée avec lui, et
+  aucune plus ancienne.
+
+### Sécurité
+
+- Sur MySQL et MariaDB, l'œuvre `Ab3` n'est plus montrée, imprimée ni exportée sous la licence déclarée pour `aB3`, et
+  peut avoir la sienne : `subject_type` et `subject_id` ne fixaient aucune collation, si bien qu'elles ignoraient la
+  casse. `BinaryKeysListener` leur donne `utf8mb4_bin`.
 
 ## 0.2.2-alpha - 2026-12-22
 
